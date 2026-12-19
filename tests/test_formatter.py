@@ -1,4 +1,5 @@
 import pytest
+
 from byteformat import format_bytes, parse_bytes
 
 
